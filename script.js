@@ -14,9 +14,8 @@
         intro:"",
         review: "",
         link: "",
-        linkDoc: "",
+        linkDoc: ""
 
-            
     },
     {
         title: "A Bridge to the Starry Skies",
@@ -30,7 +29,7 @@
         intro:"",
         review:"",
         link: "",
-        link:""
+        linkDoc:""
 
     },
     {
@@ -46,7 +45,8 @@
         review: ["Đây là bộ anime đầu tiên mình xem",
                 "Cái tên Tatsumi mình lấy từ nhân vật chính của bộ truyện này:v",
         ],
-        link: ""
+        link: "",
+        linkDoc:""
     },
     {
         title: "Date a Live",
@@ -59,7 +59,8 @@
         rating: 8.2,
         intro: "",
         review: [],
-        link: ""
+        link: "",
+        linkDoc: ""
     },
     {
         title:"Song Tinh Diệt Quỷ Sư",
@@ -72,7 +73,8 @@
         rating: 8.8,
         intro: "",
         review:[],
-        link: ""
+        link: "",
+        linkDoc: ""
     },
     {
         title: "Fly Me to The Moon",
@@ -85,7 +87,8 @@
         rating: 8.4,
         intro: "",
         review:[],
-        link: ""
+        link: "",
+        linkDoc: ""
 
     },
     {
@@ -99,7 +102,8 @@
         rating: 9,
         intro: "",
         review:[],
-        link: "https://www.youtube.com/playlist?list=PLxSscENEp7JiAoaxImun4H_FRDkFI9k3Q"
+        link: "https://www.youtube.com/playlist?list=PLxSscENEp7JiAoaxImun4H_FRDkFI9k3Q",
+        linkDoc: ""
 
 
 
@@ -115,7 +119,8 @@
         rating: 8.5,
         intro: "",
         review: [],
-        link: ""
+        link: "",
+        linkDoc: ""
 
     },
     {
@@ -129,7 +134,8 @@
         rating: 9.1,
         intro:"",
         review:[],
-        link: ""
+        link: "",
+        linkDoc: ""
     },
 
     {
@@ -145,7 +151,8 @@
         Shikimori rất xinh đẹp, dễ thương và tràn đầy tình yêu, tuy nhiên mỗi khi Izumi gặp rắc rối, cô lại trở thành người bạn gái ngầu nhất trên đời!
         Cuộc sống thường ngày dễ thương và đầy những pha kỳ thú của Shikimori, Izumi và những người bạn sẽ bắt đầu tại đây.`,
         review:[],
-        link: "https://www.youtube.com/playlist?list=PLdM751AKK4aPXPNBecZyWlru3Qe45ggrU"
+        link: "https://www.youtube.com/playlist?list=PLdM751AKK4aPXPNBecZyWlru3Qe45ggrU",
+        linkDoc:""
     },
     
     {
@@ -159,7 +166,8 @@
         rating: 9,
         intro: "hành trình trở thành vua hải tặc của Luffy..",
         review:["lan man, dài quá"],
-        link:""
+        link:"",
+        linkDoc:""
 
 
     },
@@ -175,7 +183,8 @@
         intro: "",
         review: ["bộ này bựa vl"],
                     
-         link: ""
+         link: "",
+         linkDoc: ""
 
     },
 
@@ -188,7 +197,9 @@
         genre: ["Adventure", "Action", "Comedy"],
         status: "Đang tiến hành",
         rating: 9.37,
-        intro: "Satou Kazuma, một hikikomori đam mê trò chơi, Nhưng cuộc sống ngắn ngủi của anh kết thúc vì tai nạn giao thông lãng xẹt ... Nhưng khi anh ta tỉnh dậy, một cô gái xinh đẹp, người tự gọi mình là một nữ thần đã ở phía trước đôi mắt anh ấy và đưa anh ấy đến một thế giới khác, Khi sang thế giới mới, cậu gặp ngày càng nhiều mấy cô nàng không điên thì cũng tâm thần, riết rồi cậu muốn quay trở về thế giới cũ càng nhanh càng tốt...",
+        intro: `Satou Kazuma, một hikikomori đam mê trò chơi, Nhưng cuộc sống ngắn ngủi của anh kết thúc vì tai nạn giao thông lãng xẹt ...
+                Nhưng khi anh ta tỉnh dậy, một cô gái xinh đẹp, người tự gọi mình là một nữ thần đã ở phía trước đôi mắt anh ấy và đưa anh ấy đến một thế giới khác, Khi sang thế giới mới, 
+                cậu gặp ngày càng nhiều mấy cô nàng không điên thì cũng tâm thần, riết rồi cậu muốn quay trở về thế giới cũ càng nhanh càng tốt...`,
         review: ["peak isekai, mấy con gà biết gì:))"],
         link: "https://www.youtube.com/playlist?list=PLOVZwvNm10lXlKl2VHXGmpqqygCG6XbPw",
         linkDoc:">>>"
