@@ -314,7 +314,7 @@ function renderPaginationControls(totalItems) {
     
     // Tạo vùng chứa các nút bấm căn giữa
     const paginationDiv = document.createElement("div");
-    paginationDiv.className = "flex justify-center items-center gap-2 pt-6 w-full pb-4";
+   paginationDiv.className = "col-span-2 flex justify-center items-center gap-2 pt-6 w-full pb-4";
 
     // ==========================================
     // 1. NÚT MŨI TÊN "TRƯỚC" (PREVIOUS BUTTON)
