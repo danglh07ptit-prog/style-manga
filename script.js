@@ -3,6 +3,22 @@
 // ==========================================
     const mangaData = [
     {
+        title: "Seraph of the End: Vampire Reign",
+        othertitle: "Owari no seraph",
+        image: "img/owari.jpg",
+        author: "Kagami Takaya",
+        year: "2012",
+        genre: ["Action"],
+        status: "Đang tiến hành",
+        rating: 8.5,
+        intro: `Một loại Virus xuất hiện trên Trái đất và giết hết tất cả những người bị nhiễm có tuổi trên 13. 
+                Cùng lúc đó, ma cà rồng xuất hiện từ lòng đất sâu thẳm và biến loài người thành nô lệ. Nhân vật chính Hyakuya Yuuichirou là một trẻ mồ côi, bị ma cà rồng xem như loài vật cho chúng hút máu. 
+                Dù bị giam cầm, nhưng cậu có hoài bão lớn, khao khát có ngày giết hết toàn bộ ma cà rồng.`,
+        review: "",
+        link: "",
+        linkDoc: "",
+    }
+    {
         title: "Hyouka",
         othertitle: "Kem Đá",
         image:"img/hyouka.jpg",
