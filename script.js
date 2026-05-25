@@ -2,6 +2,7 @@
 // ĐOẠN DỮ LIỆU GỐC (DATABASE MÔ PHỎNG)
 // ==========================================
     const mangaData = [
+        
     {
         title: "The Day I Became a God",
         othertitle: "Kamisama ni Natta Hi",
