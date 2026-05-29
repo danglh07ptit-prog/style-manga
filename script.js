@@ -2,6 +2,20 @@
 // ĐOẠN DỮ LIỆU GỐC (DATABASE MÔ PHỎNG)
 // ==========================================
     const mangaData = [
+    {
+         title: "Assassination Classroom",
+        othertitle: "Ansatsu Kyōshitsu",
+        image: "../img/classassin.jpg",
+        author: "Matsui Yūsei",
+        year: "2012",
+        genre: ["Action"],
+        statsus: "Hoàn thành",
+        rating: 9,
+        intro:``,
+        review: "",
+        link: "",
+        linkDoc:""
+    },
         
     {
         title: "The Day I Became a God",
@@ -17,8 +31,6 @@
         review: "",
         link: "",
         linkDoc: ""
-
-
 
 
     },
@@ -247,6 +259,11 @@
         genre: ["Adventure", "Action", "Comedy"],
         status: "Đang tiến hành",
         rating: 9.37,
+        chapters:[
+            { number: 12, date: "07/05/2026" },
+        { number: 11, date: "02/04/2026" },
+        { number: 10, date: "12/03/2026" },
+        ],
         intro: `Satou Kazuma, một hikikomori đam mê trò chơi, Nhưng cuộc sống ngắn ngủi của anh kết thúc vì tai nạn giao thông lãng xẹt ...
                 Nhưng khi anh ta tỉnh dậy, một cô gái xinh đẹp, người tự gọi mình là một nữ thần đã ở phía trước đôi mắt anh ấy và đưa anh ấy đến một thế giới khác, Khi sang thế giới mới, 
                 cậu gặp ngày càng nhiều mấy cô nàng không điên thì cũng tâm thần, riết rồi cậu muốn quay trở về thế giới cũ càng nhanh càng tốt...`,
@@ -511,31 +528,18 @@ function goToMangaDetail(manga) {
                 </div>
             </div>
 
-            <div class="space-y-2">
-                <h4 class="text-base font-black text-gray-800 flex items-center gap-2">
-                    <span class="w-1.5 h-4 bg-amber-500 rounded-full"></span> Review
-                </h4>
-                <div class="bg-gray-100 p-5 rounded-xl border border-gray-100">
-                    ${
-                        (Array.isArray(manga.review) && manga.review.length > 0) || (typeof manga.review === 'string' && manga.review.trim() !== "")
-                        ? `
-                            <ul class="list-disc pl-5 space-y-2 text-gray-700 text-[14px] leading-relaxed font-medium">
-                                ${
-                                    Array.isArray(manga.review)
-                                    ? manga.review.map(item => `<li>${item}</li>`).join('')
-                                    : `<li>${manga.review}</li>`
-                                }
-                            </ul>
-                        `
-                        : `
-                            <p class="text-gray-700 text-[14px] font-medium">
-                                Đang cập nhật...
-                            </p>
-                        `
-                    }
-                </div>
+            <div class="border border-gray-100 rounded-xl overflow-hidden">
+    ${
+        manga.chapters && manga.chapters.length > 0
+        ? manga.chapters.map(ch => `
+            <div class="flex justify-between items-center px-4 py-3 text-sm border-b border-gray-100 last:border-0 hover:bg-amber-50 transition-colors cursor-pointer">
+                <span class="text-gray-800 font-medium">Chương ${ch.number}</span>
+                <span class="text-gray-400 text-xs">${ch.date}</span>
             </div>
-
+        `).join('')
+        : `<p class="text-gray-400 text-sm p-4">Đang cập nhật...</p>`
+    }
+</div>
             ${linkXemHTML}
             ${linkDocHTML}
         </div>
