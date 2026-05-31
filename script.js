@@ -3,7 +3,22 @@
 // ==========================================
     const mangaData = [
     {
-         title: "Assassination Classroom",
+        
+        title: "Thất nghiệp chuyển sinh",
+        othertitle: "Mushoku Tensei ",
+        image: "../img/mushoku.jpg",
+        author: "Rifujin na Magonote",
+        year: "2014",
+        genre: ["Adventure"],
+        status: "Đang tiến hành",
+        rating: 9.2,
+        intro: ``,
+        link: "",
+        linkDoc: ""
+    },
+
+    {
+        title: "Assassination Classroom",
         othertitle: "Ansatsu Kyōshitsu",
         image: "../img/classassin.jpg",
         author: "Matsui Yūsei",
